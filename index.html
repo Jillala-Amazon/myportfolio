@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <header class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">Hi, I'm</p>
+        <h1>Jillala Jagadeeshwar eddy</h1>
+        <p class="hero__title">DCEO</p>
+        <p class="hero__bio">
+          I build clean, modern web experiences with HTML, CSS, and JavaScript. I enjoy crafting fast, accessible interfaces and bringing ideas to life on the web.
+        </p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#projects">View Projects</a>
+          <a class="button button--secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero__graphic" aria-hidden="true">
+        <div class="hero__circle"></div>
+      </div>
+    </header>
+
+    <section id="projects" class="section projects-section">
+      <div class="section__header">
+        <p class="section__eyebrow">Featured Work</p>
+        <h2>Projects</h2>
+        <p class="section__description">
+          A snapshot of recent work showcasing responsive design, interactive interfaces, and thoughtful user experiences.
+        </p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-card__tag">Web App</div>
+          <h3>Product Launch Dashboard</h3>
+          <p class="project-card__copy">
+            A dynamic marketing dashboard with campaign analytics, real-time updates, and mobile-first layout.
+          </p>
+          <a class="project-card__link" href="#" aria-label="View Product Launch Dashboard details">View case study</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__tag">Design System</div>
+          <h3>UI Component Library</h3>
+          <p class="project-card__copy">
+            A reusable component system for consistent branding, accessible patterns, and fast prototyping.
+          </p>
+          <a class="project-card__link" href="#" aria-label="View UI Component Library details">View case study</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__tag">Landing Page</div>
+          <h3>Startup Landing Experience</h3>
+          <p class="project-card__copy">
+            A polished, conversion-focused landing page with animation, feature highlights, and responsive layout.
+          </p>
+          <a class="project-card__link" href="#" aria-label="View Startup Landing Experience details">View case study</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="section__header">
+        <p class="section__eyebrow">Let's connect</p>
+        <h2>Contact</h2>
+        <p class="section__description">
+          Whether you have a project idea, want to collaborate, or just want to say hello, I'd love to hear from you.
+        </p>
+      </div>
+      <div class="contact-card">
+        <div>
+          <p class="contact-card__label">Email</p>
+          <a href="mailto:jillalao@amazon.com">jillalao@amazon.com</a>
+        </div>
+        <div>
+          <p class="contact-card__label">Location</p>
+          <p>Remote / New York, USA</p>
+        </div>
+        <div>
+          <p class="contact-card__label">Availability</p>
+          <p>Open to freelance and contract work</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
